@@ -72,12 +72,51 @@ body {
 }
 
 @media (max-width: 767px) {
+  body {
+    display: block;
+  }
+
   .setup-shell {
+    width: 100%;
+    padding: 1rem 0.75rem 6.5rem;
+  }
+
+  .setup-card {
+    width: 100%;
     padding: 1rem;
+    border-radius: 1.4rem;
+  }
+
+  .wizard-top {
+    align-items: center;
   }
 
   .field-row,
   .wizard-actions {
     flex-direction: column;
+  }
+
+  .setup-stage {
+    min-height: 360px;
+  }
+
+  .wizard-actions .button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .setup-shell {
+    padding-inline: 0.5rem;
+  }
+
+  .house-mark {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .selection-preview {
+    min-height: 72px;
+    padding: 0.85rem;
   }
 }

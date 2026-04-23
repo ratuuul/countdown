@@ -8,6 +8,8 @@
 }
 
 .journey-canvas {
+  display: block;
+  width: 100%;
   min-height: 72vh;
   border-radius: 2rem;
   background: radial-gradient(circle at top, rgba(255, 255, 255, 0.04), transparent 40%), rgba(255, 255, 255, 0.02);
@@ -44,5 +46,30 @@
 
   .journey-panel {
     order: -1;
+  }
+}
+
+@media (max-width: 767px) {
+  .journey-layout {
+    width: calc(100% - 1rem);
+    margin: 1rem auto 8rem;
+    gap: 1rem;
+  }
+
+  .journey-panel {
+    padding: 1rem;
+    border-radius: 1.4rem;
+  }
+
+  .journey-canvas {
+    min-height: 46vh;
+    border-radius: 1.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .data-list {
+    gap: 0.85rem;
+    margin-block: 1.1rem;
   }
 }

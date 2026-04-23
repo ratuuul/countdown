@@ -12,6 +12,7 @@
   display: flex;
   gap: 0.65rem;
   flex-wrap: wrap;
+  min-width: 0;
 }
 
 .filter-chip {
@@ -40,6 +41,7 @@
   margin-bottom: 1rem;
   padding: 1rem;
   border-radius: 1.4rem;
+  overflow-wrap: anywhere;
 }
 
 .memory-card img {
@@ -85,7 +87,26 @@
     align-items: start;
   }
 
+  .filter-bar {
+    width: 100%;
+  }
+
+  .filter-chip {
+    flex: 1 1 calc(50% - 0.65rem);
+    text-align: center;
+  }
+
   .memory-grid {
     column-count: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .memory-toolbar {
+    padding: 1rem;
+  }
+
+  .filter-chip {
+    flex-basis: 100%;
   }
 }
