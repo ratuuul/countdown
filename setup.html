@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cosmic">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Setup · Home Countdown</title>
+  <link rel="stylesheet" href="./css/root.css">
+  <link rel="stylesheet" href="./css/setup.css">
+</head>
+<body data-page="setup">
+  <main class="setup-shell">
+    <section class="setup-card glass-panel">
+      <div class="wizard-top">
+        <div id="progress-dots" class="progress-dots" aria-hidden="true"></div>
+        <button id="skip-home" class="text-button hidden" type="button">Skip to app</button>
+      </div>
+      <div id="setup-stage" class="setup-stage"></div>
+      <div class="wizard-actions">
+        <button id="back-step" class="button button-secondary" type="button">Back</button>
+        <button id="next-step" class="button button-primary" type="button">Next</button>
+      </div>
+    </section>
+  </main>
+
+  <template id="welcome-template">
+    <div class="step-body">
+      <div class="house-mark">🏠</div>
+      <p class="eyebrow">Welcome</p>
+      <h1>Let's set up your journey home</h1>
+      <p>It takes about two minutes. Everything stays on your device, with no accounts and no servers.</p>
+    </div>
+  </template>
+
+  <template id="location-template">
+    <div class="step-body">
+      <p class="eyebrow" data-step-title></p>
+      <h1 data-title></h1>
+      <p data-description></p>
+      <label class="field">
+        <span>City</span>
+        <input id="city-input" class="input" list="city-list" autocomplete="off" placeholder="Start typing a city">
+      </label>
+      <datalist id="city-list"></datalist>
+      <div id="city-preview" class="selection-preview glass-panel"></div>
+    </div>
+  </template>
+
+  <template id="return-template">
+    <div class="step-body">
+      <p class="eyebrow">Step 4</p>
+      <h1>When do you return?</h1>
+      <p>Pick your date, then name the reason that makes this countdown meaningful.</p>
+      <div class="field-row">
+        <label class="field">
+          <span>Return date</span>
+          <input id="date-input" class="input" type="date">
+        </label>
+        <label class="field">
+          <span>Time</span>
+          <input id="time-input" class="input" type="time" value="18:00">
+        </label>
+      </div>
+      <div class="pill-grid" id="reason-grid"></div>
+    </div>
+  </template>
+
+  <template id="personalize-template">
+    <div class="step-body">
+      <p class="eyebrow">Step 5</p>
+      <h1>Make it yours</h1>
+      <p>Choose your name, your atmosphere, and an optional photo that feels like home.</p>
+      <label class="field">
+        <span>Your name</span>
+        <input id="name-input" class="input" maxlength="40" placeholder="Sarah">
+      </label>
+      <div id="theme-grid" class="theme-grid"></div>
+      <label class="field">
+        <span>Optional home photo</span>
+        <input id="photo-input" class="input" type="file" accept="image/*">
+      </label>
+      <p id="photo-note" class="helper-text">Photos are compressed before being stored locally.</p>
+    </div>
+  </template>
+
+  <script type="module" src="./js/onboarding.js"></script>
+</body>
+</html>

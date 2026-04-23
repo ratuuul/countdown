@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cosmic">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milestones · Home Countdown</title>
+  <link rel="stylesheet" href="./css/root.css">
+  <link rel="stylesheet" href="./css/milestones.css">
+</head>
+<body data-page="milestones">
+  <div class="page-shell">
+    <header class="topbar glass-panel">
+      <a class="brand" href="./index.html"><span class="brand-icon-text">🏠</span><span class="brand-copy"><strong>Home Countdown</strong></span></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link" href="./journey.html">Journey</a>
+        <a class="nav-link active" href="./milestones.html">Milestones</a>
+        <a class="nav-link" href="./memories.html">Memories</a>
+        <a class="nav-link" href="./settings.html">Settings</a>
+      </nav>
+    </header>
+    <main class="content-layout">
+      <section class="page-intro">
+        <p class="eyebrow">Track the moments</p>
+        <h1>Your Milestones</h1>
+        <p>Keep the meaningful checkpoints visible so the waiting feels more human and less abstract.</p>
+      </section>
+      <section class="milestone-summary glass-panel">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120" class="progress-ring" aria-hidden="true">
+            <circle cx="60" cy="60" r="48" class="ring-bg"></circle>
+            <circle cx="60" cy="60" r="48" class="ring-fg" id="ring-fg"></circle>
+          </svg>
+          <div class="ring-center"><strong id="ring-count">0 of 0</strong><span>complete</span></div>
+        </div>
+        <button id="add-milestone" class="button button-primary" type="button">Add milestone</button>
+      </section>
+      <section id="milestone-list" class="timeline"></section>
+    </main>
+    <dialog id="milestone-dialog" class="modal">
+      <form method="dialog" class="modal-card glass-panel" id="milestone-form">
+        <h2>Milestone</h2>
+        <div id="emoji-grid" class="emoji-grid"></div>
+        <label class="field"><span>Label</span><input id="milestone-label" class="input" maxlength="50" required></label>
+        <label class="field"><span>Date</span><input id="milestone-date" class="input" type="date"></label>
+        <label class="field"><span>Note</span><textarea id="milestone-note" class="input" maxlength="200" rows="4"></textarea></label>
+        <div class="modal-actions">
+          <button class="button button-secondary" value="cancel">Cancel</button>
+          <button class="button button-primary" id="save-milestone" value="default">Save</button>
+        </div>
+      </form>
+    </dialog>
+    <nav class="mobile-nav glass-panel" aria-label="Mobile">
+      <a href="./index.html">🏠<span>Home</span></a>
+      <a href="./journey.html">🌍<span>Journey</span></a>
+      <a class="active" href="./milestones.html">⭐<span>Milestones</span></a>
+      <a href="./memories.html">📷<span>Memories</span></a>
+      <a href="./settings.html">⚙<span>Settings</span></a>
+    </nav>
+  </div>
+  <script type="module" src="./js/milestones.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cosmic">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Countdown</title>
+  <meta name="description" content="Your journey back home, visualized.">
+  <meta name="theme-color" content="#f5a623">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./css/root.css">
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body data-page="home">
+  <div class="app-shell">
+    <canvas id="scene-canvas" class="scene-canvas" aria-hidden="true"></canvas>
+    <div class="scene-fallback"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="topbar glass-panel">
+      <a class="brand" href="./index.html" aria-label="Home Countdown home">
+        <svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M10 30 32 12l22 18v22a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z"></path>
+          <path d="M24 56V38h16v18"></path>
+        </svg>
+        <span class="brand-copy">
+          <strong>Home Countdown</strong>
+          <span id="streak-badge" class="badge hidden">3+ day streak</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link active" href="./index.html">Home</a>
+        <a class="nav-link" href="./journey.html">Journey</a>
+        <a class="nav-link" href="./milestones.html">Milestones</a>
+        <a class="nav-link" href="./memories.html">Memories</a>
+        <a class="nav-link" href="./settings.html" aria-label="Settings">Settings</a>
+      </nav>
+    </header>
+
+    <main class="main-view">
+      <section class="hero">
+        <p id="greeting-line" class="eyebrow">Good evening</p>
+        <h1 id="destination-title" class="hero-title">Returning home</h1>
+        <p id="return-date-line" class="hero-subtitle">Set your journey to begin.</p>
+
+        <div id="countdown-grid" class="countdown-grid" aria-live="polite">
+          <article class="count-card glass-panel"><span class="count-value">--</span><span class="count-label">Days</span></article>
+          <article class="count-card glass-panel"><span class="count-value">--</span><span class="count-label">Hours</span></article>
+          <article class="count-card glass-panel"><span class="count-value">--</span><span class="count-label">Minutes</span></article>
+          <article class="count-card glass-panel"><span class="count-value">--</span><span class="count-label">Seconds</span></article>
+        </div>
+
+        <section id="celebration-panel" class="celebration-panel glass-panel hidden">
+          <h2>You're home!</h2>
+          <p>The waiting is over. Time to start your next chapter.</p>
+          <button id="restart-countdown" class="button button-primary" type="button">Start a new countdown</button>
+        </section>
+
+        <div class="progress-shell glass-panel">
+          <div class="progress-copy">
+            <span id="progress-line">Your journey is taking shape.</span>
+            <span id="progress-percent">0%</span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill"></div>
+            <div id="progress-markers" class="progress-markers"></div>
+          </div>
+        </div>
+
+        <p id="motivation-line" class="motivation-line">Every second that passes is a second closer to where you belong.</p>
+        <p id="home-time-line" class="home-time-line"></p>
+
+        <button id="journey-ribbon" class="distance-ribbon glass-panel" type="button">
+          <span id="distance-origin">Current city</span>
+          <span class="distance-track"><span class="plane">✈</span></span>
+          <span id="distance-home">Home city</span>
+          <strong id="distance-value">0 km away</strong>
+        </button>
+
+        <section class="stats-strip">
+          <a href="./settings.html" class="stat-card glass-panel">
+            <span class="stat-icon">🔥</span>
+            <strong id="stat-streak">0-day streak</strong>
+            <span>Keep your rhythm alive</span>
+          </a>
+          <a href="./milestones.html" class="stat-card glass-panel">
+            <span class="stat-icon">📅</span>
+            <strong id="stat-next">No milestone yet</strong>
+            <span>Your next marker</span>
+          </a>
+          <a href="./journey.html" class="stat-card glass-panel">
+            <span class="stat-icon">🌅</span>
+            <strong id="stat-since-left">0 days since you left</strong>
+            <span>Distance turned into time</span>
+          </a>
+        </section>
+      </section>
+    </main>
+
+    <nav class="mobile-nav glass-panel" aria-label="Mobile">
+      <a class="active" href="./index.html">🏠<span>Home</span></a>
+      <a href="./journey.html">🌍<span>Journey</span></a>
+      <a href="./milestones.html">⭐<span>Milestones</span></a>
+      <a href="./memories.html">📷<span>Memories</span></a>
+      <a href="./settings.html">⚙<span>Settings</span></a>
+    </nav>
+  </div>
+
+  <script type="module" src="./js/index.js"></script>
+</body>
+</html>

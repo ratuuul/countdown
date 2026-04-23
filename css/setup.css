@@ -1,0 +1,83 @@
+body {
+  display: grid;
+  place-items: center;
+}
+
+.setup-shell {
+  width: min(100%, 1100px);
+  padding: 2rem;
+}
+
+.setup-card {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  padding: 1.5rem;
+  border-radius: 2rem;
+}
+
+.wizard-top,
+.wizard-actions,
+.field-row {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.wizard-actions {
+  margin-top: 2rem;
+}
+
+.setup-stage {
+  min-height: 440px;
+  display: grid;
+  align-items: center;
+}
+
+.step-body {
+  display: grid;
+  gap: 1rem;
+}
+
+.house-mark {
+  display: grid;
+  place-items: center;
+  width: 5rem;
+  height: 5rem;
+  font-size: 2rem;
+  border-radius: 1.5rem;
+  background: var(--accent-dim);
+}
+
+.selection-preview {
+  min-height: 84px;
+  padding: 1rem;
+  border-radius: 1.2rem;
+}
+
+.progress-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.progress-dots span {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.progress-dots span.active {
+  background: var(--accent);
+  box-shadow: 0 0 20px rgba(245, 166, 35, 0.4);
+}
+
+@media (max-width: 767px) {
+  .setup-shell {
+    padding: 1rem;
+  }
+
+  .field-row,
+  .wizard-actions {
+    flex-direction: column;
+  }
+}

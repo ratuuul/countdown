@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cosmic">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings · Home Countdown</title>
+  <link rel="stylesheet" href="./css/root.css">
+  <link rel="stylesheet" href="./css/settings.css">
+</head>
+<body data-page="settings">
+  <div class="page-shell">
+    <header class="topbar glass-panel">
+      <a class="brand" href="./index.html"><span class="brand-icon-text">🏠</span><span class="brand-copy"><strong>Home Countdown</strong></span></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link" href="./journey.html">Journey</a>
+        <a class="nav-link" href="./milestones.html">Milestones</a>
+        <a class="nav-link" href="./memories.html">Memories</a>
+        <a class="nav-link active" href="./settings.html">Settings</a>
+      </nav>
+    </header>
+    <main class="content-layout settings-layout">
+      <section class="page-intro">
+        <p class="eyebrow">Tune the experience</p>
+        <h1>Settings</h1>
+      </section>
+      <form id="settings-form" class="settings-grid">
+        <section class="settings-card glass-panel">
+          <h2>Profile</h2>
+          <label class="field"><span>Name</span><input id="settings-name" class="input"></label>
+          <label class="field"><span>Current city</span><input id="settings-current-city" class="input"></label>
+          <label class="field"><span>Home city</span><input id="settings-home-city" class="input"></label>
+          <label class="field"><span>Return date</span><input id="settings-return-date" class="input" type="datetime-local"></label>
+          <label class="field"><span>Reason</span><input id="settings-reason" class="input"></label>
+        </section>
+        <section class="settings-card glass-panel">
+          <h2>Appearance</h2>
+          <div id="settings-theme-grid" class="theme-grid"></div>
+          <label class="field"><span>Background photo</span><input id="settings-photo" class="input" type="file" accept="image/*"></label>
+        </section>
+        <section class="settings-card glass-panel">
+          <h2>Sound</h2>
+          <label class="toggle-row"><span>Ambient sound</span><input id="settings-sound" type="checkbox"></label>
+          <label class="field"><span>Volume</span><input id="settings-volume" type="range" min="0" max="100" value="40"></label>
+        </section>
+        <section class="settings-card glass-panel">
+          <h2>Notifications</h2>
+          <label class="toggle-row"><span>Milestone alerts</span><input id="settings-alerts" type="checkbox"></label>
+          <label class="toggle-row"><span>Daily reminder</span><input id="settings-daily" type="checkbox"></label>
+          <label class="field"><span>Reminder time</span><input id="settings-reminder" class="input" type="time"></label>
+          <label class="toggle-row"><span>Special day reminders</span><input id="settings-special" type="checkbox"></label>
+          <button id="enable-notifications" class="button button-secondary" type="button">Enable browser notifications</button>
+        </section>
+        <section class="settings-card glass-panel">
+          <h2>Data</h2>
+          <div class="action-row">
+            <button id="export-data" class="button button-secondary" type="button">Export JSON</button>
+            <label class="button button-secondary file-button">
+              Import JSON
+              <input id="import-data" type="file" accept="application/json">
+            </label>
+          </div>
+          <div class="reset-box">
+            <label class="field"><span>Type RESET to clear everything</span><input id="reset-confirmation" class="input"></label>
+            <button id="reset-data" class="button danger-button" type="button">Reset all data</button>
+          </div>
+        </section>
+        <section class="settings-card glass-panel">
+          <h2>About</h2>
+          <p>Version 2.0 Overkill Edition</p>
+          <p>All data is stored locally on your device. Nothing is sent anywhere.</p>
+        </section>
+      </form>
+    </main>
+    <nav class="mobile-nav glass-panel" aria-label="Mobile">
+      <a href="./index.html">🏠<span>Home</span></a>
+      <a href="./journey.html">🌍<span>Journey</span></a>
+      <a href="./milestones.html">⭐<span>Milestones</span></a>
+      <a href="./memories.html">📷<span>Memories</span></a>
+      <a class="active" href="./settings.html">⚙<span>Settings</span></a>
+    </nav>
+  </div>
+  <script type="module" src="./js/settings.js"></script>
+</body>
+</html>

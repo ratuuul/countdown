@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cosmic">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Journey · Home Countdown</title>
+  <link rel="stylesheet" href="./css/root.css">
+  <link rel="stylesheet" href="./css/journey.css">
+</head>
+<body data-page="journey">
+  <div class="page-shell">
+    <header class="topbar glass-panel">
+      <a class="brand" href="./index.html"><span class="brand-icon-text">🏠</span><span class="brand-copy"><strong>Home Countdown</strong></span></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link active" href="./journey.html">Journey</a>
+        <a class="nav-link" href="./milestones.html">Milestones</a>
+        <a class="nav-link" href="./memories.html">Memories</a>
+        <a class="nav-link" href="./settings.html">Settings</a>
+      </nav>
+    </header>
+    <main class="journey-layout">
+      <canvas id="journey-canvas" class="journey-canvas" aria-hidden="true"></canvas>
+      <aside class="journey-panel glass-panel">
+        <p class="eyebrow">Your Journey</p>
+        <h1 id="journey-heading">From here to home</h1>
+        <dl class="data-list">
+          <div><dt>From</dt><dd id="from-line"></dd></div>
+          <div><dt>To</dt><dd id="to-line"></dd></div>
+          <div><dt>Distance</dt><dd id="distance-line"></dd></div>
+          <div><dt>Flight time</dt><dd id="flight-line"></dd></div>
+          <div><dt>Direction</dt><dd id="direction-line"></dd></div>
+          <div><dt>Time zones</dt><dd id="timezone-line"></dd></div>
+        </dl>
+        <a href="./index.html" class="button button-primary">Back to Countdown</a>
+      </aside>
+    </main>
+    <nav class="mobile-nav glass-panel" aria-label="Mobile">
+      <a href="./index.html">🏠<span>Home</span></a>
+      <a class="active" href="./journey.html">🌍<span>Journey</span></a>
+      <a href="./milestones.html">⭐<span>Milestones</span></a>
+      <a href="./memories.html">📷<span>Memories</span></a>
+      <a href="./settings.html">⚙<span>Settings</span></a>
+    </nav>
+  </div>
+  <script type="module" src="./js/journey-page.js"></script>
+</body>
+</html>

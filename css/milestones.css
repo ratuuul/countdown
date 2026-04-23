@@ -1,0 +1,131 @@
+.milestone-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 1.6rem;
+  margin-bottom: 2rem;
+}
+
+.ring-wrap {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.progress-ring {
+  width: 120px;
+  height: 120px;
+  transform: rotate(-90deg);
+}
+
+.ring-bg,
+.ring-fg {
+  fill: none;
+  stroke-width: 10;
+}
+
+.ring-bg {
+  stroke: rgba(255, 255, 255, 0.08);
+}
+
+.ring-fg {
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-dasharray: 301.59;
+  stroke-dashoffset: 301.59;
+}
+
+.ring-center {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.timeline {
+  position: relative;
+  display: grid;
+  gap: 1rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(50% - 1px);
+  width: 2px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.timeline-item {
+  position: relative;
+  width: calc(50% - 1rem);
+  padding: 1rem 1.2rem;
+  border-radius: 1.4rem;
+}
+
+.timeline-item:nth-child(odd) {
+  justify-self: start;
+}
+
+.timeline-item:nth-child(even) {
+  justify-self: end;
+}
+
+.timeline-item.is-complete {
+  opacity: 0.72;
+}
+
+.timeline-item.is-auto {
+  border-style: dashed;
+}
+
+.timeline-meta,
+.timeline-actions,
+.emoji-grid {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.timeline-actions button {
+  border: 0;
+  color: var(--text-secondary);
+  background: transparent;
+  cursor: pointer;
+}
+
+.emoji-option {
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 0.9rem;
+  padding: 0.55rem;
+  cursor: pointer;
+}
+
+.emoji-option.active {
+  background: var(--accent-dim);
+  border-color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .timeline::before {
+    left: 0.7rem;
+  }
+
+  .timeline-item {
+    width: calc(100% - 2rem);
+    justify-self: end !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .milestone-summary {
+    flex-direction: column;
+    align-items: start;
+  }
+}

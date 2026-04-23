@@ -1,0 +1,48 @@
+.journey-layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr min(360px, 38vw);
+  gap: 1.5rem;
+  width: min(1300px, calc(100% - 2rem));
+  margin: 1.5rem auto 7rem;
+}
+
+.journey-canvas {
+  min-height: 72vh;
+  border-radius: 2rem;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.04), transparent 40%), rgba(255, 255, 255, 0.02);
+}
+
+.journey-panel {
+  align-self: start;
+  padding: 1.4rem;
+  border-radius: 1.8rem;
+}
+
+.data-list {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.data-list div {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.data-list dt {
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+
+@media (max-width: 900px) {
+  .journey-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-panel {
+    order: -1;
+  }
+}

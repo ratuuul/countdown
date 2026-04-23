@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cosmic">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memories · Home Countdown</title>
+  <link rel="stylesheet" href="./css/root.css">
+  <link rel="stylesheet" href="./css/memories.css">
+</head>
+<body data-page="memories">
+  <div class="page-shell">
+    <header class="topbar glass-panel">
+      <a class="brand" href="./index.html"><span class="brand-icon-text">🏠</span><span class="brand-copy"><strong>Home Countdown</strong></span></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link" href="./journey.html">Journey</a>
+        <a class="nav-link" href="./milestones.html">Milestones</a>
+        <a class="nav-link active" href="./memories.html">Memories</a>
+        <a class="nav-link" href="./settings.html">Settings</a>
+      </nav>
+    </header>
+    <main class="content-layout">
+      <section class="page-intro">
+        <p class="eyebrow">Journal the wait</p>
+        <h1>Memory Wall</h1>
+        <p>Capture small moments, difficult days, and the flashes of joy that will matter when you look back.</p>
+      </section>
+      <section class="memory-toolbar glass-panel">
+        <div id="filter-bar" class="filter-bar"></div>
+        <button id="add-memory" class="button button-primary" type="button">Add memory</button>
+      </section>
+      <section id="memory-grid" class="memory-grid"></section>
+    </main>
+    <dialog id="memory-dialog" class="modal">
+      <form method="dialog" class="modal-card glass-panel" id="memory-form">
+        <h2>Add Memory</h2>
+        <label class="field"><span>Photo</span><input id="memory-photo" class="input" type="file" accept="image/*"></label>
+        <p id="memory-photo-note" class="helper-text"></p>
+        <label class="field"><span>Title</span><input id="memory-title" class="input" maxlength="80" required></label>
+        <label class="field"><span>Story</span><textarea id="memory-body" class="input" rows="5" required></textarea></label>
+        <div id="mood-grid" class="pill-grid"></div>
+        <label class="field"><span>Location</span><input id="memory-location" class="input"></label>
+        <div class="modal-actions">
+          <button class="button button-secondary" value="cancel">Cancel</button>
+          <button class="button button-primary" id="save-memory" value="default">Save</button>
+        </div>
+      </form>
+    </dialog>
+    <nav class="mobile-nav glass-panel" aria-label="Mobile">
+      <a href="./index.html">🏠<span>Home</span></a>
+      <a href="./journey.html">🌍<span>Journey</span></a>
+      <a href="./milestones.html">⭐<span>Milestones</span></a>
+      <a class="active" href="./memories.html">📷<span>Memories</span></a>
+      <a href="./settings.html">⚙<span>Settings</span></a>
+    </nav>
+  </div>
+  <script type="module" src="./js/memories.js"></script>
+</body>
+</html>
